@@ -62,7 +62,7 @@ include('includes/side-bar.php');
 									<div class="profile-info-name"> Username </div>
 
 									<div class="profile-info-value">
-										<span>sayeham100</span>
+										<span>Sayeham100</span>
 									</div>
 								</div>
 
